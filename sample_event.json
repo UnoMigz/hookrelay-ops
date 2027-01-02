@@ -1,0 +1,1 @@
+{"event_id": "evt_001", "event_type": "payment.completed", "data": {"amount": 500, "currency": "PHP"}}
